@@ -1,0 +1,37 @@
+:root {
+  /* Surface & Background Colors */
+  --ui-bg: #0a0a0c;
+  --ui-surface: #121215;
+  --ui-surface-hover: #1a1a1f;
+  --ui-border: rgba(255, 255, 255, 0.1);
+
+  /* Typography Colors */
+  --ui-text-primary: #f3f4f6;
+  --ui-text-secondary: #9ca3af;
+  --ui-text-muted: #6b7280;
+
+  /* Accent Colors */
+  --ui-accent: #6366f1;
+  --ui-accent-hover: #4f46e5;
+  --ui-accent-text: #ffffff;
+
+  /* Semantics */
+  --ui-destructive: #ef4444;
+  --ui-destructive-hover: #dc2626;
+  --ui-success: #10b981;
+  --ui-warning: #f59e0b;
+
+  /* Radii */
+  --ui-radius-sm: 6px;
+  --ui-radius-md: 8px;
+  --ui-radius-lg: 12px;
+  --ui-radius-full: 9999px;
+
+  /* Spacing */
+  --ui-space-1: 0.25rem;
+  --ui-space-2: 0.5rem;
+  --ui-space-3: 0.75rem;
+  --ui-space-4: 1rem;
+  --ui-space-6: 1.5rem;
+  --ui-space-8: 2rem;
+}
