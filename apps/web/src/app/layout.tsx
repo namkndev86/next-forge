@@ -4,7 +4,8 @@ import { CoreProvider } from "@repo/core";
 
 export const metadata: Metadata = {
   title: "Next.js Enterprise Reference Architecture",
-  description: "World-class production reference architecture for enterprise Next.js applications.",
+  description:
+    "World-class production reference architecture for enterprise Next.js applications.",
 };
 
 export default function RootLayout({
